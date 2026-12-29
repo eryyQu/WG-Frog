@@ -51,6 +51,29 @@ Both components are in the `driver` folder, with their sources and licenses desc
 - Logs and the list of tunnel names are plain text. Remove private names and addresses before you attach a log to an issue.
 - Report security problems privately through **Security → Report a vulnerability** on GitHub, not in a public issue.
 
+## What's next
+
+No dates, just the order I plan to work in.
+
+**Next**
+
+- VXLAN directly between two computers
+- “Which way will the traffic go?”: type an address and see which tunnel handles it
+- “Why doesn't it work?”: the program checks the tunnel and tells you what is wrong
+
+**After that**
+
+- WireGuard server mode, with a QR code for phones
+- Two computers in one local network without a MikroTik
+
+**Later**
+
+- Kill switch, as an option for each tunnel
+- Tunnel groups
+- Access to the whole local network behind the server
+
+Missing something? [Open an issue](https://github.com/zaba44/WG-Frog/issues) and tell me how you would use it.
+
 ## Build
 
 You need the .NET 10 SDK on Windows.

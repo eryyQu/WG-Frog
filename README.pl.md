@@ -51,6 +51,29 @@ Oba składniki są w folderze `driver`, a ich źródła i licencje opisuje [NOTI
 - Dziennik i lista nazw tuneli są otwartym tekstem. Zanim dołączysz dziennik do zgłoszenia, usuń z niego prywatne nazwy i adresy.
 - Problemy z bezpieczeństwem zgłaszaj prywatnie przez **Security → Report a vulnerability** na GitHubie, a nie w publicznym zgłoszeniu.
 
+## Co dalej
+
+Bez dat, tylko kolejność, w jakiej planuję pracować.
+
+**Najpierw**
+
+- VXLAN bezpośrednio między dwoma komputerami
+- „Którędy pójdzie ruch?”: wpisujesz adres i widzisz, który tunel go obsłuży
+- „Dlaczego nie działa?”: program sprawdza tunel i mówi, co jest nie tak
+
+**Potem**
+
+- tryb serwera WireGuard, z kodem QR dla telefonów
+- dwa komputery w jednej sieci lokalnej bez MikroTika
+
+**Później**
+
+- blokada ruchu poza tunelem (kill switch) jako opcja przy tunelu
+- grupy tuneli
+- dostęp do całej sieci lokalnej za serwerem
+
+Czegoś brakuje? [Zgłoś to](https://github.com/zaba44/WG-Frog/issues) i napisz, do czego byłoby Ci potrzebne.
+
 ## Budowanie
 
 Potrzebny jest .NET 10 SDK w Windows. Uruchom `build.bat` albo użyj poleceń z [README.md](README.md#build).
